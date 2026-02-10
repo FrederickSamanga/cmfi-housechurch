@@ -24,21 +24,21 @@ class CustomUser(AbstractUser):
         on_delete=models.SET_NULL,
         null=True,
         blank=True,
-        related_name='leaders'
+        related_name='assigned_users'
     )
     locality = models.ForeignKey(
         'church.Locality',
         on_delete=models.SET_NULL,
         null=True,
         blank=True,
-        related_name='leaders'
+        related_name='assigned_users'
     )
     house_church = models.ForeignKey(
         'church.HouseChurch',
         on_delete=models.SET_NULL,
         null=True,
         blank=True,
-        related_name='leaders'
+        related_name='assigned_users'
     )
 
     created_at = models.DateTimeField(auto_now_add=True)

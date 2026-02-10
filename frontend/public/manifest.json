@@ -1,0 +1,26 @@
+{
+  "name": "CMFI House Church",
+  "short_name": "House Church",
+  "description": "House Church Register Management System for CMFI Zimbabwe",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0C3467",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/CMFI.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/CMFI.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "lang": "en"
+}

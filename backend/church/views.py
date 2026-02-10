@@ -2,7 +2,7 @@ from rest_framework import viewsets, status
 from rest_framework.decorators import action
 from rest_framework.response import Response
 from rest_framework.permissions import IsAuthenticated
-from django.db.models import Count
+from django.db.models import Count, Q
 from .models import Province, Locality, HouseChurch, Member
 from .serializers import (
     ProvinceSerializer, LocalitySerializer,
@@ -61,7 +61,6 @@ class HouseChurchViewSet(viewsets.ModelViewSet):
     def get_queryset(self):
         user = self.request.user
         qs = HouseChurch.objects.select_related('locality', 'locality__province')
-        qs = qs.annotate(member_count=Count('members', filter=Member.objects.filter(is_active=True)))
 
         if user.role == 'admin':
             return qs.all()

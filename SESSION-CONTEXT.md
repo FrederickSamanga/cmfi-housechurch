@@ -1,5 +1,5 @@
 # Session Context
 
-**Current Task**: Database and user flow design review with user
-**Last Completed**: Created ERD, user flow, and requirements documentation
-**Blockers**: Awaiting user approval of design before implementation
+**Current Task**: Setting up Django + Next.js project structure
+**Last Completed**: Backend models/API and frontend initialization
+**Blockers**: Need to create database and run migrations
